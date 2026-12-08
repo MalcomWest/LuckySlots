@@ -3,7 +3,9 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?logo=javascript)
 ![JSX](https://img.shields.io/badge/JSX-React-blue)
 ![CSS](https://img.shields.io/badge/CSS3-Styling-1572B6?logo=css3)
-![Parcel](https://img.shields.io/badge/Parcel-Bundler-orange)
+![Parcel](https://img.shields.io/badge/Parcel-Bundler-orange).
+
+
 **A fun, interactive slot machine game built with React.**
 
 Test your luck, spin the reels, collect virtual credits, and keep track of your previous spins!
