@@ -1,0 +1,25 @@
+
+/* ==============================
+   HEADER / NAVBAR
+============================== */
+
+.navBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.523);
+    font-size: 1.3rem;
+    padding-bottom: 10px;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.right > img {
+    height: 40px;
+    width: 40px;
+    object-fit: contain;
+}

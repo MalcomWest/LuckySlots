@@ -1,0 +1,37 @@
+/* ==============================
+   MAIN LAYOUT
+============================== */
+
+main {
+    margin-top: 20px;
+    margin-bottom: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.mainTop {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: gray;
+    letter-spacing: 1.3px;
+}
+
+.mainMiddleTop {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-size: 2rem;
+}
+
+.luckText {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1rem;
+    color: gray;
+    letter-spacing: 1.3px;
+}
+

@@ -1,0 +1,119 @@
+
+/* ==============================
+   SLOT MACHINE
+============================== */
+
+
+.slotWrapper {
+    background-color: #294332;
+    color: #F1EBDD;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    height: 300px;
+    gap: 10px;
+}
+
+.slotMidWrapper {
+    width: 100%;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.diffSlots {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+    height: 50%;
+}
+
+.slots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    border-radius: 20px;
+    background-color: #F4EBD8;
+    font-size: 2rem;
+}
+
+.slotSpin {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 50%;
+    width: 100%;
+    padding: 20px;
+    background-color: #B94F3C;
+    border-radius: 20px;
+    border: none;
+    gap: 10px;
+}
+
+
+
+
+/* ==============================
+   INPUT & SPIN BUTTON
+============================== */
+
+.moneyInput {
+    font-size: 1.4rem;
+    background-color: transparent;
+    border: 2px solid #F1EBDD;
+    padding: 4px;
+    border-radius: 4px;
+    color: #F1EBDD;
+    outline: none;
+    text-align: center;
+    max-width: 312px;
+    width: 100%;
+}
+
+.spinner {
+    font-size: 1.3rem;
+    padding: 2px;
+    max-width: 60px;
+    width: 100%;
+    font-family: "Dancing Script";
+    font-weight: bold;
+    background-color: #F1EBDD;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* ==============================
+   POPUP
+============================== */
+
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #f0e7e7;
+    color: black;
+    padding: 30px;
+    border-radius: 12px;
+    z-index: 1000;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.closeBtn {
+    padding: 3px;
+    font-size: 1.2rem;
+    border: none;
+    background-color: rgba(128, 128, 128, 0.37);
+    border-radius: 5px;
+    margin-top: 20px;
+}

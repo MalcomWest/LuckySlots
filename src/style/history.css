@@ -1,0 +1,48 @@
+
+
+/* ==============================
+   HISTORY TABLE
+============================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+thead {
+    width: 100%;
+}
+
+tbody {
+    display: block;
+    max-height: 80px;
+    overflow-y: auto;
+}
+
+thead tr,
+tbody tr {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    align-items: center;
+}
+
+th,
+td {
+    text-align: center;
+    padding: 8px 4px;
+    min-width: 0;
+}
+
+
+/* ==============================
+   HISTORY SECTION
+============================== */
+
+.mainBottomTop {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
